@@ -1,8 +1,6 @@
 # Mirsad (مرصاد) — 4G/5G router manager
 
-**iOS + Windows · Arabic-first · in public beta on TestFlight**
-
-[**Try the iOS beta on TestFlight →**](https://testflight.apple.com/join/UycfKD1j)
+**iOS + Windows · Arabic-first · private beta (not public yet)**
 
 Mirsad reads a home 4G/5G router (Huawei, FiberHome) over the local network. It turns raw signal numbers into clear answers: how good the connection is right now, which band to lock, and whether a game server will lag. Everything stays on the device. Nothing is sent to a server.
 
@@ -24,6 +22,6 @@ Mirsad reads a home 4G/5G router (Huawei, FiberHome) over the local network. It 
 |---|---|---|
 | <img src="screenshots/iphone-home.png" width="230"> | <img src="screenshots/windows-home.jpg" width="230"> | <img src="screenshots/windows-games.jpg" width="230"> |
 
-The source code is private. This repo is the public showcase.
+The app is in private testing and the source code is private. This repo is the public showcase.
 
 Built by Khaled ([@Op_ksa88](https://x.com/Op_ksa88)) — see my [profile](https://github.com/ispada88-op).
